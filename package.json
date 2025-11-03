@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-jenkins-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"No tests\" && exit 0",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quindej3/nodejs-jenkins-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/quindej3/nodejs-jenkins-app/issues"
+  },
+  "homepage": "https://github.com/quindej3/nodejs-jenkins-app#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
